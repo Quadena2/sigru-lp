@@ -1,0 +1,79 @@
+# SIGRU-LP
+# Archivos excluidos del control de versiones
+
+# Variables de entorno y secretos
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+
+# Confguracion locales de Spring Boot
+application-local.properties
+application-local.yml
+application-local.yaml
+
+# Java y Maven
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Conservar Maven Wrapper
+!.mvn/wrapper/maven-wrapper.jar
+
+# React, Node.js y Vite
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+coverage/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Visual Studio Code
+.vscode/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# PostgreSQL y respaldos
+pgdata/
+backups/
+*.dump
+*.backup
+*.sql.gz
+
+# Podman y almacenamiento local
+volumes/
+uploads/
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Archivos temporales
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
